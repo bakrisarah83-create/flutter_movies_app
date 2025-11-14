@@ -1,0 +1,23 @@
+{
+  "@@locale": "en",
+  "name": "Name",
+  "appTitle": "Movies App",
+  "loginButton": "Login",
+  "email": "Email",
+  "password": "Password",
+  "forgotPassword": "Forgot Password?",
+  "noAccount": "Don't have an account?",
+  "createOne": "Create One",
+  "loginWithGoogle": "Login with Google",
+  "registerTitle": "Create Your Account",
+  "confirmPassword": "Confirm Password",
+  "phoneNumber": "Phone Number",
+  "createAccount": "Create Account",
+  "alreadyHaveAccount": "Already have an account?",
+  "loginSuccess": "Login successful",
+  "forgotPassword": "Forgot Password",
+  "forgotPasswordDescription": "Enter your email to receive a password reset link.",
+  "resetPasswordButton": "Send Reset Link",
+  "resetLinkSent": "Reset link sent to your email!",
+  "backToLogin": "Back to Login"
+}

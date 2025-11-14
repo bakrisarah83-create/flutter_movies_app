@@ -1,0 +1,23 @@
+{
+  "@@locale": "ar",
+  "name": "الاسم",
+  "appTitle": "تطبيق الأفلام",
+  "loginButton": "تسجيل الدخول",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "noAccount": "ليس لديك حساب؟",
+  "createOne": "إنشاء حساب",
+  "loginWithGoogle": "تسجيل الدخول باستخدام جوجل",
+  "registerTitle": "إنشاء حساب جديد",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "phoneNumber": "رقم الهاتف",
+  "createAccount": "إنشاء الحساب",
+  "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+  "loginSuccess": "تم تسجيل الدخول بنجاح",
+  "forgotPassword": "نسيت كلمة المرور",
+  "forgotPasswordDescription": "أدخل بريدك الإلكتروني لإرسال رابط إعادة تعيين كلمة المرور.",
+  "resetPasswordButton": "إرسال الرابط",
+  "resetLinkSent": "تم إرسال الرابط إلى بريدك الإلكتروني!",
+  "backToLogin": "العودة لتسجيل الدخول"
+}
